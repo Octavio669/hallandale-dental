@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Maria Chacin | Hallandale Dental Care</title>
+<meta name="description" content="Invisalign, smile design, cleanings and cosmetic dentistry with Dr. Maria Chacin at Hallandale Dental Care, Hallandale / Miami, Florida. Book on WhatsApp.">
+<meta name="theme-color" content="#eef9f8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Maria Chacin | Hallandale Dental Care">
+<meta property="og:description" content="Your smile, in expert hands. Invisalign and cosmetic dentistry in Hallandale / Miami.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='92 92 226 234'%3E%3Cpath fill='%2342a85c' d='M109 170C112 118 175 100 215 102C252 104 280 125 274 147L212 274C198 296 182 320 165 318C140 314 108 225 109 170Z'/%3E%3Cpath fill='%2362cbf0' d='M164 170C172 140 225 133 274 147L212 272C190 245 160 205 164 170Z'/%3E%3Cpath fill='%2398f3e8' d='M284 153C296 160 302 180 299 200C295 245 275 300 252 306C240 308 228 296 221 284Z'/%3E%3C/svg%3E">
+<link rel="preload" href="plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="playfair-display-latin-wght-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="dr-maria-chacin.jpg" as="image" fetchpriority="high">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"Hallandale Dental Care","telephone":"+1-754-235-5924","areaServed":["Hallandale, Florida","Miami, Florida"],"knowsLanguage":["en","es"],"employee":{"@type":"Person","name":"Dr. Maria Carolina Chacin","honorificSuffix":"DDS"}}
+</script>
+
+<!-- Hero motion component, unmodified styles -->
+<style>
+  .hdc-hero-stage {
+    --hdc-bg: #ffffff;
+    --hdc-aqua-400: #49c7c1;
+    --hdc-aqua-500: #1fa8a3;
+    --hdc-coral-400: #f28c7d;
+    --hdc-coral-500: #e57566;
+    --hdc-ink: #16373e;
+    --hdc-glass-bg: rgba(255, 255, 255, 0.84);
+    --hdc-glass-border: rgba(255, 255, 255, 0.96);
+    --hdc-cycle: 4s;
+    --hdc-ease: cubic-bezier(0.45, 0.05, 0.55, 0.95);
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 560px;
+    min-height: 430px;
+    margin-inline: auto;
+    padding: 40px 24px;
+    background-color: var(--hdc-bg);
+    isolation: isolate;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .hdc-hero-stage *, .hdc-hero-stage *::before, .hdc-hero-stage *::after { box-sizing: border-box; }
+  .hdc-backdrop {
+    position: absolute; inset: 0; pointer-events: none; z-index: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .hdc-aura {
+    position: absolute; width: 390px; height: 390px; border-radius: 50%;
+    background: radial-gradient(circle at 48% 46%, rgba(216,245,243,0.65) 0%, rgba(239,251,250,0.42) 48%, rgba(255,255,255,0) 74%);
+    animation: hdc-aura-breathe var(--hdc-cycle) var(--hdc-ease) infinite;
+    will-change: transform, opacity;
+  }
+  .hdc-blob { position: absolute; width: 356px; height: 356px; overflow: visible; will-change: transform; }
+  .hdc-blob--primary { animation: hdc-blob-float-a var(--hdc-cycle) var(--hdc-ease) infinite; }
+  .hdc-blob--secondary {
+    width: 374px; height: 374px;
+    animation: hdc-blob-float-b var(--hdc-cycle) var(--hdc-ease) infinite;
+    animation-delay: -2s;
+  }
+  .hdc-orbit-ring {
+    position: absolute; width: 332px; height: 332px; border-radius: 50%;
+    border: 1px solid rgba(73,199,193,0.22);
+    animation: hdc-ring-breathe var(--hdc-cycle) var(--hdc-ease) infinite;
+    will-change: transform;
+  }
+  .hdc-accent-dot { position: absolute; border-radius: 50%; display: block; }
+  .hdc-accent-dot--coral {
+    top: 22px; right: 54px; width: 8px; height: 8px;
+    background: var(--hdc-coral-400);
+    box-shadow: 0 0 0 4px rgba(242,140,125,0.16);
+    animation: hdc-dot-pulse var(--hdc-cycle) var(--hdc-ease) infinite;
+    animation-delay: -1s;
+  }
+  .hdc-accent-dot--aqua {
+    bottom: 36px; left: 34px; width: 6px; height: 6px;
+    background: var(--hdc-aqua-400);
+    box-shadow: 0 0 0 4px rgba(73,199,193,0.16);
+    animation: hdc-dot-pulse var(--hdc-cycle) var(--hdc-ease) infinite;
+    animation-delay: -3s;
+  }
+  .hdc-portrait-wrap {
+    position: relative; z-index: 2; width: 286px; height: 286px;
+    animation: hdc-portrait-float var(--hdc-cycle) var(--hdc-ease) infinite;
+    will-change: transform;
+  }
+  .hdc-portrait-frame {
+    position: relative; width: 100%; height: 100%; border-radius: 50%; padding: 6px;
+    background: linear-gradient(145deg, #ffffff 0%, #e2f7f5 52%, rgba(242,140,125,0.22) 100%);
+    box-shadow:
+      0 24px 54px -16px rgba(31,168,163,0.22),
+      0 8px 20px -6px rgba(22,55,62,0.08),
+      0 0 0 1px rgba(73,199,193,0.14);
+  }
+  .hdc-portrait-clip {
+    position: relative; width: 100%; height: 100%; border-radius: 50%;
+    overflow: hidden; background-color: #f4efe9; border: 3px solid #ffffff;
+  }
+  .hdc-portrait-img {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+    object-position: center 22%; transform: scale(1.03);
+    user-select: none; -webkit-user-drag: none;
+  }
+  .hdc-portrait-sheen {
+    position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+    background: linear-gradient(145deg, rgba(255,255,255,0.28) 0%, rgba(255,255,255,0) 42%);
+  }
+  .hdc-sparkles { position: absolute; inset: -26px; pointer-events: none; z-index: 3; }
+  .hdc-sparkle {
+    position: absolute; display: block;
+    animation: hdc-sparkle-twinkle var(--hdc-cycle) var(--hdc-ease) infinite;
+    will-change: transform, opacity;
+    filter: drop-shadow(0 0 6px rgba(73,199,193,0.35));
+  }
+  .hdc-sparkle--1 { top: 26px; right: 20px; width: 22px; height: 22px; color: var(--hdc-aqua-400); animation-delay: 0s; }
+  .hdc-sparkle--2 { top: 72px; left: 8px; width: 16px; height: 16px; color: #ffffff; filter: drop-shadow(0 0 5px rgba(31,168,163,0.45)); animation-delay: -1.35s; }
+  .hdc-sparkle--3 { top: 12px; left: 72px; width: 12px; height: 12px; color: var(--hdc-coral-400); filter: drop-shadow(0 0 5px rgba(242,140,125,0.35)); animation-delay: -2.4s; }
+  .hdc-sparkle--4 { bottom: 58px; right: 4px; width: 15px; height: 15px; color: var(--hdc-aqua-500); animation-delay: -3.1s; }
+  .hdc-sparkle--5 { bottom: 24px; left: 52px; width: 13px; height: 13px; color: #7ee0db; animation-delay: -0.7s; }
+
+  .hdc-badge {
+    position: absolute; z-index: 4; display: inline-flex; align-items: center; gap: 10px;
+    padding: 10px 15px 10px 11px; border-radius: 16px;
+    background: var(--hdc-glass-bg);
+    -webkit-backdrop-filter: blur(14px) saturate(135%);
+    backdrop-filter: blur(14px) saturate(135%);
+    border: 1px solid var(--hdc-glass-border);
+    box-shadow:
+      0 12px 30px -10px rgba(22,55,62,0.12),
+      0 2px 8px -2px rgba(31,168,163,0.08),
+      inset 0 1px 0 rgba(255,255,255,0.9);
+    color: var(--hdc-ink); white-space: nowrap; will-change: transform;
+  }
+  .hdc-badge--location { top: 52px; left: 8px; animation: hdc-card-float-a var(--hdc-cycle) var(--hdc-ease) infinite; animation-delay: -0.55s; }
+  .hdc-badge--specialty { bottom: 48px; right: 6px; animation: hdc-card-float-b var(--hdc-cycle) var(--hdc-ease) infinite; animation-delay: -2.25s; }
+  .hdc-badge-icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 32px; height: 32px; border-radius: 11px; }
+  .hdc-badge-icon--coral { background: linear-gradient(135deg, #fff1ee 0%, #fde3de 100%); color: var(--hdc-coral-500); }
+  .hdc-badge-icon--aqua { background: linear-gradient(135deg, #eafaf9 0%, #d4f4f1 100%); color: var(--hdc-aqua-500); }
+  .hdc-badge-text { font-size: 13px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.25; color: var(--hdc-ink); }
+
+  @keyframes hdc-portrait-float { 0%, 100% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(0,-7px,0) scale(1.012); } }
+  @keyframes hdc-blob-float-a { 0%, 100% { transform: translate3d(0,0,0) scale(1) rotate(0deg); } 50% { transform: translate3d(6px,-8px,0) scale(1.032) rotate(3deg); } }
+  @keyframes hdc-blob-float-b { 0%, 100% { transform: translate3d(0,0,0) scale(1) rotate(0deg); } 50% { transform: translate3d(-7px,6px,0) scale(1.028) rotate(-3deg); } }
+  @keyframes hdc-aura-breathe { 0%, 100% { transform: scale(0.98); opacity: 0.82; } 50% { transform: scale(1.05); opacity: 1; } }
+  @keyframes hdc-ring-breathe { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.022) rotate(4deg); } }
+  @keyframes hdc-dot-pulse { 0%, 100% { transform: scale(0.9); opacity: 0.72; } 50% { transform: scale(1.18); opacity: 1; } }
+  @keyframes hdc-sparkle-twinkle {
+    0%, 100% { opacity: 0; transform: scale(0.42) rotate(-12deg); }
+    38% { opacity: 0.95; transform: scale(1.04) rotate(4deg); }
+    55% { opacity: 0.85; transform: scale(0.95) rotate(8deg); }
+    82% { opacity: 0; transform: scale(0.45) rotate(14deg); }
+  }
+  @keyframes hdc-card-float-a { 0%, 100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-8px,0); } }
+  @keyframes hdc-card-float-b { 0%, 100% { transform: translate3d(0,0,0); } 50% { transform: translate3d(0,-7px,0); } }
+
+  @media (max-width: 599px) {
+    .hdc-hero-stage { max-width: 100%; min-height: 360px; padding: 46px 12px 54px; }
+    .hdc-aura { width: 300px; height: 300px; }
+    .hdc-blob { width: 274px; height: 274px; }
+    .hdc-blob--secondary { width: 290px; height: 290px; }
+    .hdc-orbit-ring { width: 256px; height: 256px; }
+    .hdc-portrait-wrap { width: clamp(206px, 58vw, 238px); height: clamp(206px, 58vw, 238px); }
+    .hdc-sparkles { inset: -18px; }
+    .hdc-badge { gap: 8px; padding: 8px 12px 8px 9px; border-radius: 14px; }
+    .hdc-badge-icon { width: 26px; height: 26px; border-radius: 9px; }
+    .hdc-badge-icon svg { width: 14px; height: 14px; }
+    .hdc-badge-text { font-size: 12px; }
+    .hdc-badge--location { top: 10px; left: 8px; }
+    .hdc-badge--specialty { bottom: 10px; right: 8px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .hdc-hero-stage *, .hdc-hero-stage *::before, .hdc-hero-stage *::after {
+      animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    }
+    .hdc-sparkle { opacity: 0.7; transform: scale(0.9); }
+  }
+</style>
+
+<style>
+@font-face{font-family:'Plus Jakarta Sans';src:url(plus-jakarta-sans-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url(playfair-display-latin-wght-italic.woff2) format('woff2');font-weight:400 900;font-style:italic;font-display:swap}
+
+:root{
+  --pearl:#f8fcfc; --aqua:#49c7c1; --teal:#1fa8a3; --teal-ink:#0f7672; --deep:#0d262b;
+  --coral:#f28c7d; --ink:#12323a; --muted:#46636a;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --glass:linear-gradient(145deg,rgba(255,255,255,.72),rgba(255,255,255,.38));
+  --shadow:0 1px 2px rgba(13,38,43,.04),0 12px 28px -12px rgba(13,38,43,.12),0 40px 80px -40px rgba(31,168,163,.38);
+  --title:linear-gradient(102deg,#0d262b 8%,#135159 48%,#1fa8a3 104%);
+  --wrap:min(1200px,100% - 40px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:104px;-webkit-text-size-adjust:100%}
+body{
+  margin:0;overflow-x:clip;color:var(--ink);
+  font:400 1.0625rem/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background:linear-gradient(180deg,#f8fcfc 0%,#e9f8f7 14%,#f8fcfc 30%,#eef9f8 52%,#fdf4f1 70%,#e6f7f5 86%,#cdeeeb 100%);
+}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul,ol{list-style:none} fieldset{border:0;min-width:0}
+img,svg{display:block;max-width:100%} img{height:auto}
+a{color:inherit} button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--teal-ink);outline-offset:4px;border-radius:12px}
+.wrap{width:var(--wrap);margin-inline:auto;position:relative}
+section{position:relative}
+.sec{padding-block:clamp(84px,11vw,152px)}
+
+h1,h2{font-weight:600;letter-spacing:-.042em;line-height:1.04;text-wrap:balance}
+h1{font-size:clamp(2.85rem,1.7rem + 5vw,5.5rem)}
+h2{font-size:clamp(2.3rem,1.6rem + 3vw,4.1rem)}
+h3{font-size:clamp(1.35rem,1.2rem + .6vw,1.7rem);font-weight:600;letter-spacing:-.028em;line-height:1.2}
+.grad{background:var(--title);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.14em}
+em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.02em;padding-right:.05em}
+.lead{color:var(--muted);font-size:clamp(1.06rem,1rem + .35vw,1.25rem);max-width:34em;text-wrap:pretty}
+
+/* Mesh layers: painted once, they bleed past the section so no seam shows */
+.mesh{position:absolute;inset:-14% 0;z-index:-1;pointer-events:none;overflow:clip}
+.aurora{position:absolute;border-radius:50%;pointer-events:none;animation:drift 22s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate3d(6%,5%,0) scale(1.14)}}
+
+/* Buttons */
+.btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.65em;min-height:56px;padding:0 1.7em;
+  border-radius:99px;text-decoration:none;font-weight:700;letter-spacing:-.012em;color:var(--deep);white-space:nowrap;
+  background:linear-gradient(120deg,#ffc0b2 0%,#f7a091 38%,#f28c7d 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.65),0 6px 14px -6px rgba(229,117,102,.5),0 18px 42px -12px rgba(242,140,125,.68);
+  transition:transform .5s var(--ease),box-shadow .5s var(--ease);
+}
+.btn svg{width:1.25em;height:1.25em;flex:none}
+.btn:active{transform:scale(.975)}
+.link{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:.5em;min-height:48px;color:var(--ink);background:linear-gradient(90deg,var(--teal),var(--coral)) 0 calc(50% + .85em)/100% 1.5px no-repeat}
+.link svg{width:1em;height:1em;transition:transform .5s var(--ease)}
+
+/* Header */
+.top{position:fixed;z-index:50;inset:max(12px,env(safe-area-inset-top)) 0 auto;pointer-events:none}
+.bar{
+  pointer-events:auto;width:min(1200px,100% - 24px);margin:auto;display:flex;align-items:center;gap:10px;
+  padding:8px 8px 8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.75);
+  background:linear-gradient(120deg,rgba(255,255,255,.9),rgba(236,250,249,.76));
+  -webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);
+  box-shadow:inset 0 1px 0 #fff,0 14px 40px -18px rgba(13,38,43,.3);
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto;min-width:0;line-height:1.2}
+.brand svg{width:28px;height:32px;flex:none}
+.brand b{display:block;font-size:.84rem;font-weight:700;letter-spacing:-.025em}
+.brand span span{display:block;font-size:.74rem;color:var(--muted)}
+.nav{display:none}
+.lang{display:flex;flex:none;padding:3px;border-radius:99px;background:rgba(18,50,58,.07);position:relative}
+.lang button{position:relative;border:0;background:none;width:36px;height:38px;border-radius:99px;font-size:.78rem;font-weight:700;cursor:pointer;color:var(--muted);transition:color .3s}
+.lang button[aria-pressed=true]{color:var(--deep)}
+.lang::before{content:'';position:absolute;inset:3px auto 3px 3px;width:36px;border-radius:99px;background:linear-gradient(145deg,#fff,#dcf6f4);box-shadow:0 3px 10px -3px rgba(13,38,43,.3);transition:transform .55s var(--ease)}
+[lang=es] .lang::before{transform:translateX(36px)}
+.bar .btn{min-height:44px;padding:0 1.15em;font-size:.86rem;flex:none}
+
+/* Hero */
+.hero{padding:clamp(118px,15vh,170px) 0 clamp(48px,7vw,90px);isolation:isolate}
+.hero .mesh{inset:0 0 -22%;background:
+  radial-gradient(56% 42% at 88% 12%,rgba(73,199,193,.5),transparent 72%),
+  radial-gradient(44% 34% at 100% 62%,rgba(242,140,125,.36),transparent 72%),
+  radial-gradient(48% 40% at 0% 78%,rgba(73,199,193,.32),transparent 74%),
+  radial-gradient(38% 28% at 6% 4%,rgba(242,140,125,.17),transparent 74%);
+  -webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.hero .a1{width:min(900px,150vw);aspect-ratio:1;right:-22%;top:4%;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(190,240,236,.62) 38%,transparent 69%)}
+.hero .a2{width:min(620px,110vw);aspect-ratio:1;right:22%;bottom:2%;background:radial-gradient(circle,rgba(255,196,184,.42),transparent 68%);animation-duration:28s;animation-direction:alternate-reverse}
+.hero .wrap{display:grid;gap:20px}
+.hero .lead{margin-top:20px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;margin-top:32px}
+.stage{min-width:0;margin-inline:-14px}
+.stage .hdc-hero-stage{--hdc-bg:transparent}
+
+/* Figures strip */
+.facts{display:grid;gap:0;border-radius:32px;padding:8px 26px}
+.facts>div{display:flex;align-items:center;gap:20px;padding:20px 0}
+.facts>div+div{border-top:1px solid rgba(31,168,163,.2)}
+.facts dt{flex:none;min-width:1.25em;font-size:clamp(2.9rem,2.2rem + 2.4vw,4.4rem);font-weight:600;letter-spacing:-.06em;line-height:1;padding-right:.06em}
+.facts dd{color:var(--muted);line-height:1.45;font-size:1rem}
+.glass{
+  background:var(--glass);border:1px solid rgba(255,255,255,.4);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 0 0 1px rgba(255,255,255,.35),var(--shadow);
+}
+
+/* Treatments */
+.care .mesh{background:
+  radial-gradient(46% 34% at 4% 34%,rgba(73,199,193,.42),transparent 72%),
+  radial-gradient(42% 32% at 98% 56%,rgba(242,140,125,.3),transparent 72%),
+  radial-gradient(48% 30% at 58% 82%,rgba(73,199,193,.34),transparent 72%)}
+.head{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,64px)}
+.bento{display:grid;gap:16px}
+.tile{
+  position:relative;overflow:hidden;border-radius:36px;padding:26px;display:flex;flex-direction:column;min-height:430px;
+  text-decoration:none;transition:transform .7s var(--ease),box-shadow .7s var(--ease);
+}
+.tile::before{content:'';position:absolute;inset:0;opacity:0;transition:opacity .5s;pointer-events:none;background:radial-gradient(340px circle at var(--x,50%) var(--y,30%),rgba(255,255,255,.85),transparent 70%)}
+.tile>*{position:relative}
+.tile .art{flex:1;position:relative;min-height:236px;margin:-16px -16px 24px;border-radius:26px;overflow:hidden;box-shadow:0 18px 36px -22px rgba(13,38,43,.5)}
+.tile .art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.tile .art::after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.4);background:linear-gradient(200deg,rgba(73,199,193,.14),transparent 45%)}
+.care .note{color:var(--muted)}
+.tile p{color:var(--muted);margin-top:10px;max-width:34em;font-size:1rem;line-height:1.6}
+.tile .more{display:inline-flex;align-items:center;gap:.5em;margin-top:18px;font-weight:700;font-size:.95rem;color:var(--teal-ink)}
+.more svg{width:1em;height:1em;transition:transform .5s var(--ease)}
+.tile.dark{color:#f3fbfa;border-color:rgba(140,235,229,.28);background:
+  radial-gradient(70% 60% at 82% 8%,rgba(73,199,193,.62),transparent 72%),
+  radial-gradient(60% 50% at 6% 38%,rgba(242,140,125,.32),transparent 72%),
+  linear-gradient(160deg,#12444b,#0d262b 72%);
+  box-shadow:inset 0 1px 0 rgba(180,250,245,.35),0 40px 80px -36px rgba(13,38,43,.65)}
+.tile.dark::before{background:radial-gradient(380px circle at var(--x,50%) var(--y,30%),rgba(73,199,193,.3),transparent 70%)}
+.tile.dark p{color:#bcd6d8}.tile.dark .more{color:#8ceae4}
+
+/* Results */
+.dark-panel{
+  width:calc(100% - 16px);margin-inline:auto;border-radius:clamp(36px,5vw,64px);overflow:hidden;color:#eaf7f6;isolation:isolate;
+  background:
+    radial-gradient(50% 34% at 92% 4%,rgba(31,168,163,.62),transparent 74%),
+    radial-gradient(46% 30% at 0% 44%,rgba(73,199,193,.34),transparent 74%),
+    radial-gradient(38% 24% at 96% 74%,rgba(242,140,125,.27),transparent 74%),
+    linear-gradient(168deg,#123a41,#0d262b 34%,#091c20);
+}
+.dark-panel .aurora{z-index:-1;width:min(820px,130vw);aspect-ratio:1;left:-12%;top:10%;background:radial-gradient(circle,rgba(73,199,193,.3),transparent 66%)}
+.dark-panel .grad{background-image:linear-gradient(102deg,#fff 6%,#c4f3ef 52%,#49c7c1 104%)}
+.dark-panel .lead,.dark-panel figcaption{color:#b4d0d3}
+.case{display:grid;gap:36px;align-items:center}
+.lit{position:relative;border-radius:34px;padding:1.5px;background:linear-gradient(150deg,#a9f6f0,rgba(73,199,193,.25) 34%,rgba(242,140,125,.35) 68%,#f7a394);box-shadow:0 0 70px -8px rgba(73,199,193,.42),0 50px 90px -40px #000}
+.lit img{width:100%;border-radius:32.5px}
+.case-main .lit{max-width:540px;margin-inline:auto;width:100%}
+.case-copy h2+p{margin-top:22px}
+.points{margin-top:32px;border-radius:28px;padding:6px 24px;background:linear-gradient(145deg,rgba(255,255,255,.13),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.22)}
+.points li{padding:18px 0}.points li+li{border-top:1px solid rgba(255,255,255,.12)}
+.points b{display:block;font-weight:600;font-size:1.1rem;color:#fff;letter-spacing:-.015em}
+.points span{color:#b4d0d3;font-size:1rem;line-height:1.55;display:block;margin-top:2px}
+.ba{margin-top:clamp(64px,8vw,110px)}
+.ba h3{margin-bottom:24px;max-width:22em;text-wrap:balance}
+.pair{display:grid;gap:22px}
+.pair .lit{border-radius:28px}.pair .lit img{border-radius:26.5px;aspect-ratio:1000/477;object-fit:cover}
+.pair figcaption{margin-top:12px;font-size:1rem}
+.note{margin-top:26px;font-size:.9rem;color:#a3c3c6}
+
+/* About */
+.about .mesh{background:
+  radial-gradient(48% 36% at 100% 22%,rgba(73,199,193,.36),transparent 72%),
+  radial-gradient(46% 34% at 0% 58%,rgba(242,140,125,.27),transparent 74%)}
+.about .wrap{display:grid;gap:52px;align-items:center}
+.photos{position:relative;padding:0 0 86px;max-width:520px;width:100%;margin-inline:auto}
+.photos .big{width:88%;border-radius:200px 200px 40px 40px;box-shadow:0 0 0 8px rgba(255,255,255,.55),0 50px 90px -40px rgba(13,38,43,.55)}
+.photos .small{position:absolute;right:0;bottom:0;width:54%;border-radius:28px;border:6px solid rgba(255,255,255,.88);box-shadow:0 30px 60px -26px rgba(13,38,43,.55)}
+.about h2+p{margin-top:22px}.about .lead+.lead{margin-top:14px}
+.sign{margin-top:26px;font-weight:700;letter-spacing:-.02em;font-size:1.12rem}
+.sign span{display:block;font-weight:400;font-size:1rem;color:var(--muted);letter-spacing:0}
+.values{margin-top:32px;display:grid}
+.values li{padding:18px 0;border-top:1px solid rgba(31,168,163,.26)}
+.values b{display:block;font-weight:600;font-size:1.12rem;letter-spacing:-.018em}
+.values span{color:var(--muted);font-size:1rem;line-height:1.55}
+
+/* Visit */
+.visit{padding-top:0}
+.steps{display:grid;border-radius:36px;padding:10px 24px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:22px 0;align-items:baseline}
+.steps li+li{border-top:1px solid rgba(31,168,163,.2)}
+.steps li::before{content:counter(s);grid-row:span 2;font-size:2.3rem;font-weight:600;line-height:1;letter-spacing:-.05em;background:var(--title);-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps h3{font-size:1.16rem}.steps p{color:var(--muted);font-size:1rem;line-height:1.55}
+
+/* Booking */
+.book .mesh{inset:-10% 0 -30%;background:
+  radial-gradient(54% 40% at 88% 40%,rgba(31,168,163,.5),transparent 72%),
+  radial-gradient(44% 32% at 58% 84%,rgba(242,140,125,.42),transparent 72%),
+  radial-gradient(52% 40% at 0% 66%,rgba(73,199,193,.48),transparent 72%)}
+.book .wrap{display:grid;gap:40px}.book .wrap>*,.hero .wrap>*{min-width:0}
+.tel{margin-top:26px}
+.tel small{display:block;font-size:1rem;color:var(--muted)}
+.tel a{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem);font-weight:600;letter-spacing:-.035em;text-decoration:none;display:inline-block;padding-block:8px}
+.form{border-radius:40px;padding:28px 22px}
+.form legend,.form .lbl{font-weight:700;letter-spacing:-.015em;padding:0;margin-bottom:12px;display:block}
+.form fieldset+fieldset,.form .field{margin-top:28px}
+.opts{display:grid;gap:10px}
+.opts.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,132px),1fr))}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt span{display:flex;align-items:center;gap:10px;min-height:54px;padding:10px 14px;border-radius:18px;line-height:1.3;font-size:1rem;font-weight:500;background:rgba(255,255,255,.62);border:1px solid rgba(31,168,163,.24);transition:background .4s,border-color .4s,box-shadow .4s}
+.opt span::before{content:'';width:18px;height:18px;flex:none;border-radius:50%;border:1.5px solid #6f9a9c;background:#fff;transition:border .35s var(--ease)}
+.opt input:checked+span{background:linear-gradient(120deg,#fff,#d8f5f2);border-color:var(--teal);box-shadow:0 12px 26px -14px rgba(31,168,163,.7)}
+.opt input:checked+span::before{border:6px solid var(--teal-ink)}
+.opt input:focus-visible+span{outline:2px solid var(--teal-ink);outline-offset:3px}
+.txt{width:100%;min-height:54px;padding:0 18px;border-radius:18px;border:1px solid rgba(31,168,163,.24);background:rgba(255,255,255,.62)}
+.txt::placeholder{color:#57747a}
+.preview{margin-top:28px;border-radius:22px 22px 22px 6px;padding:16px 18px;background:linear-gradient(135deg,#dcf8e6,#d3f4ef);font-size:.98rem;line-height:1.55;white-space:pre-line;overflow-wrap:anywhere;box-shadow:inset 0 1px 0 #fff}
+.form .btn{width:100%;margin-top:18px;min-height:60px}
+.form .fine{font-size:.9rem;color:var(--muted);margin-top:14px;text-align:center;text-wrap:balance}
+
+/* Footer */
+footer{margin:clamp(20px,4vw,48px) 8px 8px;border-radius:clamp(36px,5vw,64px);color:#d8ebec;padding:clamp(44px,6vw,76px) 0 36px;background:radial-gradient(50% 90% at 100% 0%,rgba(31,168,163,.6),transparent 74%),radial-gradient(40% 80% at 0% 100%,rgba(242,140,125,.24),transparent 74%),linear-gradient(160deg,#123a41,#0a1f24)}
+footer .cols{display:grid;gap:28px}
+footer .brand b{font-size:1.15rem;color:#fff}footer .brand span span{font-size:1rem;color:#b4d0d3}footer .brand svg{width:42px;height:48px}
+footer ul{display:grid;gap:4px}footer li a{display:inline-block;padding:8px 0;text-decoration:none;color:#eaf7f6}
+footer .legal{margin-top:36px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:.88rem;color:#a3c3c6}
+.dark-panel :focus-visible,footer :focus-visible{outline-color:#8ceae4}
+
+/* Scroll reveal, only when JS is there to undo it */
+.js .rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.off *{animation-play-state:paused!important}
+
+@media (hover:hover) and (pointer:fine){
+  .btn:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),0 10px 18px -6px rgba(229,117,102,.5),0 26px 56px -12px rgba(242,140,125,.9)}
+  .link:hover svg,.tile:hover .more svg{transform:translateX(5px)}
+  .tile:hover{transform:translateY(-6px)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 20px 40px -16px rgba(13,38,43,.16),0 60px 100px -40px rgba(31,168,163,.6);transition-delay:0s!important}
+  .tile:hover::before{opacity:1}
+  .tile:hover .art img{transform:scale(1.045)}
+  .opt:hover span{background:rgba(255,255,255,.92)}
+  .nav a:hover{background:rgba(31,168,163,.13)}
+  footer li a:hover{color:#8ceae4}
+}
+@media (max-width:479px){
+  .bar{gap:8px;padding-left:12px}.bar .brand{gap:8px}.bar .brand svg{width:24px;height:27px}.bar .brand b{font-size:.79rem;letter-spacing:-.035em}
+  .lang button,.lang::before{width:31px}[lang=es] .lang::before{transform:translateX(31px)}
+  .bar .btn{font-size:.8rem;padding:0 1em}
+}
+@media (max-width:379px){.bar{padding-left:18px}.bar .brand svg{display:none}}
+@media (min-width:640px){
+  :root{--wrap:min(1200px,100% - 80px)}
+  .facts{grid-template-columns:repeat(3,1fr);padding:10px 12px}
+  .facts>div{flex-direction:column;align-items:flex-start;gap:12px;padding:24px 22px}
+  .facts>div+div{border-top:0;border-left:1px solid rgba(31,168,163,.2)}
+  .pair{grid-template-columns:1fr 1fr}
+  .form{padding:44px}.opts.tx{grid-template-columns:1fr 1fr}.opts.tx .opt:last-child{grid-column:1/-1}
+  .tile{padding:36px}.tile .art{margin:-24px -24px 28px;min-height:300px}.steps{padding:16px 40px}
+  footer .cols{grid-template-columns:1.6fr 1fr 1fr}
+  .dark-panel{width:calc(100% - 32px)}footer{margin-inline:16px;margin-bottom:16px}
+}
+@media (min-width:960px){
+  .nav a{padding:11px 16px;border-radius:99px;text-decoration:none;font-size:.93rem;font-weight:600;transition:background .3s}
+  .bar{padding-left:22px}.brand span{display:flex;align-items:center}.brand b{font-size:1rem}
+  .brand span span{font-size:.93rem;margin-left:12px;padding-left:12px;border-left:1px solid rgba(18,50,58,.22)}
+  footer .brand span{display:block}footer .brand span span{margin:0;padding:0;border:0}
+  .bar .btn{min-height:46px;font-size:.93rem;padding:0 1.5em}
+  .hero .wrap.main{grid-template-columns:1.08fr 1fr;align-items:center;min-height:min(640px,72vh)}
+  .head{grid-template-columns:1.3fr 1fr;align-items:end;gap:60px}
+  .bento{grid-template-columns:repeat(12,1fr);gap:20px}
+  .tile{grid-column:span 5;min-height:540px;border-radius:44px}.tile .art{border-radius:32px}.tile.w{grid-column:span 7}
+  .case-main{grid-template-columns:1fr 1.08fr;gap:84px}
+  .about .wrap{grid-template-columns:1fr 1.1fr;gap:88px}
+  .visit .wrap,.book .wrap{display:grid;grid-template-columns:1fr 1.25fr;gap:84px;align-items:start}
+  .visit .head,.book .head{display:block;position:sticky;top:130px;margin:0}.visit .lead,.book .lead{margin-top:20px}
+}
+@media (min-width:1080px){.nav{display:flex;gap:2px;margin-right:10px;white-space:nowrap}}
+@media (min-width:1240px){.stage{transform:scale(1.13);transform-origin:50% 50%}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.aurora{animation:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .btn,.tile,.tile *{transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#top"><svg viewBox="104 98 200 224" aria-hidden="true"><path fill="#42a85c" d="M109 170C112 118 175 100 215 102C252 104 280 125 274 147L212 274C198 296 182 320 165 318C140 314 108 225 109 170Z"/><path fill="#62cbf0" d="M164 170C172 140 225 133 274 147L212 272C190 245 160 205 164 170Z"/><path fill="#98f3e8" d="M284 153C296 160 302 180 299 200C295 245 275 300 252 306C240 308 228 296 221 284Z"/></svg><span><b>Hallandale Dental Care</b><span>Dr. Maria Chacin</span></span></a>
+    <nav class="nav" aria-label="Main" data-i18n-aria="nav">
+      <a href="#treatments" data-i18n="n1">Treatments</a>
+      <a href="#results" data-i18n="n2">Results</a>
+      <a href="#about" data-i18n="n3">About</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language" data-i18n-aria="lang">
+      <button type="button" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false" aria-label="Español">ES</button>
+    </div>
+    <a class="btn" href="#book" data-i18n="booknow">Book Now</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="mesh" aria-hidden="true"><i class="aurora a1"></i><i class="aurora a2"></i></div>
+    <div class="wrap main">
+      <div>
+        <h1 class="grad" data-i18n="h1">Your smile, in <em>expert</em> hands</h1>
+        <p class="lead" data-i18n="sub">Invisalign, smile design and cosmetic dentistry with Dr. Maria Chacin. She listens first, explains every option, and plans a result that looks like you.</p>
+        <div class="cta">
+          <a class="btn" data-wa="hello" target="_blank" rel="noopener" href="https://wa.me/17542355924?text=Hi%20Dr.%20Chacin!%20I'd%20like%20to%20book%20an%20appointment."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.300-1 1-1 2.300s1 2.600 1.100 2.800c.1.2 1.900 3 4.700 4.200 1.700.7 2.400.8 3.300.7.5-.1 1.500-.6 1.800-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.200-.5-.4Z"/></svg><span data-i18n="cta">Book on WhatsApp</span></a>
+          <a class="link" href="#results"><span data-i18n="see">See results</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h11M9 3.500 13.500 8 9 12.500"/></svg></a>
+        </div>
+      </div>
+      <div class="stage" data-live>
+        <div class="hdc-hero-stage" role="region" aria-label="Dr. Maria Chacin — Hallandale Dental Care">
+          <div class="hdc-backdrop" aria-hidden="true">
+            <div class="hdc-aura"></div>
+            <svg class="hdc-blob hdc-blob--primary" viewBox="0 0 400 400" fill="none">
+              <defs>
+                <linearGradient id="hdc-snip-g1" x1="40" y1="30" x2="360" y2="370" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#D7F5F2" stop-opacity="0.92" />
+                  <stop offset="55%" stop-color="#E9FAF8" stop-opacity="0.72" />
+                  <stop offset="100%" stop-color="#BFECE8" stop-opacity="0.58" />
+                </linearGradient>
+              </defs>
+              <path d="M214 34C279 38 338 80 356 142C374 205 349 276 297 318C245 360 165 374 106 339C48 304 20 227 36 160C52 93 149 30 214 34Z" fill="url(#hdc-snip-g1)" />
+            </svg>
+            <svg class="hdc-blob hdc-blob--secondary" viewBox="0 0 400 400" fill="none">
+              <defs>
+                <linearGradient id="hdc-snip-g2" x1="340" y1="40" x2="60" y2="360" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#B4EAE5" stop-opacity="0.46" />
+                  <stop offset="65%" stop-color="#E4F9F7" stop-opacity="0.32" />
+                  <stop offset="100%" stop-color="#FDE7E3" stop-opacity="0.28" />
+                </linearGradient>
+              </defs>
+              <path d="M174 44C236 27 308 58 341 114C374 171 364 252 318 302C272 352 192 370 130 342C68 313 27 244 37 177C47 110 112 61 174 44Z" fill="url(#hdc-snip-g2)" />
+            </svg>
+            <div class="hdc-orbit-ring">
+              <span class="hdc-accent-dot hdc-accent-dot--coral"></span>
+              <span class="hdc-accent-dot hdc-accent-dot--aqua"></span>
+            </div>
+          </div>
+
+          <div class="hdc-portrait-wrap">
+            <div class="hdc-portrait-frame">
+              <div class="hdc-portrait-clip">
+                <img
+                  class="hdc-portrait-img"
+                  src="dr-maria-chacin.jpg"
+                  alt="Dr. Maria Chacin — Hallandale Dental Care"
+                  width="800"
+                  height="800"
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+                <span class="hdc-portrait-sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="hdc-sparkles" aria-hidden="true">
+              <svg class="hdc-sparkle hdc-sparkle--1" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5C12.8 7.4 16.6 11.2 22.5 12C16.6 12.8 12.8 16.6 12 22.5C11.2 16.6 7.4 12.8 1.5 12C7.4 11.2 11.2 7.4 12 1.5Z"/></svg>
+              <svg class="hdc-sparkle hdc-sparkle--2" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5C12.8 7.4 16.6 11.2 22.5 12C16.6 12.8 12.8 16.6 12 22.5C11.2 16.6 7.4 12.8 1.5 12C7.4 11.2 11.2 7.4 12 1.5Z"/></svg>
+              <svg class="hdc-sparkle hdc-sparkle--3" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5C12.8 7.4 16.6 11.2 22.5 12C16.6 12.8 12.8 16.6 12 22.5C11.2 16.6 7.4 12.8 1.5 12C7.4 11.2 11.2 7.4 12 1.5Z"/></svg>
+              <svg class="hdc-sparkle hdc-sparkle--4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5C12.8 7.4 16.6 11.2 22.5 12C16.6 12.8 12.8 16.6 12 22.5C11.2 16.6 7.4 12.8 1.5 12C7.4 11.2 11.2 7.4 12 1.5Z"/></svg>
+              <svg class="hdc-sparkle hdc-sparkle--5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5C12.8 7.4 16.6 11.2 22.5 12C16.6 12.8 12.8 16.6 12 22.5C11.2 16.6 7.4 12.8 1.5 12C7.4 11.2 11.2 7.4 12 1.5Z"/></svg>
+            </div>
+          </div>
+
+          <div class="hdc-badge hdc-badge--location">
+            <span class="hdc-badge-icon hdc-badge-icon--coral" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.4l2.74 5.56 6.14.89-4.44 4.33 1.05 6.11L12 16.4l-5.49 2.89 1.05-6.11-4.44-4.33 6.14-.89L12 2.4z"/>
+              </svg>
+            </span>
+            <span class="hdc-badge-text" data-i18n="badge1">Care in Hallandale / Miami</span>
+          </div>
+
+          <div class="hdc-badge hdc-badge--specialty">
+            <span class="hdc-badge-icon hdc-badge-icon--aqua" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8.2 3.5C5.6 3.5 4 5.6 4 8.4c0 2.5.8 4.4 1.5 6.8.6 2 1.3 5.3 2.7 5.3 1.1 0 1.6-2.4 2.3-4.2.3-.8.9-1.2 1.5-1.2s1.2.4 1.5 1.2c.7 1.8 1.2 4.2 2.3 4.2 1.4 0 2.1-3.3 2.7-5.3.7-2.4 1.5-4.3 1.5-6.8 0-2.8-1.6-4.9-4.2-4.9-1.5 0-2.7.7-3.8.7s-2.3-.7-3.8-.7Z"/>
+                <path d="M9.4 9.2c.8.8 1.7 1.2 2.6 1.2s1.8-.4 2.6-1.2"/>
+              </svg>
+            </span>
+            <span class="hdc-badge-text" data-i18n="badge2">Invisalign &amp; Cosmetic Dentistry</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top:clamp(28px,4vw,56px)">
+      <dl class="facts glass rv">
+        <div><dt class="grad">1:1</dt><dd data-i18n="f1">Your exam, diagnosis and plan, all directly with Dr. Chacin</dd></div>
+        <div><dt class="grad">5</dt><dd data-i18n="f2">Steps included in your visit, from full exam to detailed estimate</dd></div>
+        <div><dt class="grad">2</dt><dd data-i18n="f3">Languages. Ask anything in English or Spanish</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="care sec" id="treatments">
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head">
+        <h2 class="grad rv" data-i18n="t_h">Treatments, made <em>personal</em></h2>
+        <p class="lead rv" style="--d:1" data-i18n="t_p">Tell us what you would change about your smile, or what you want to keep healthy. We start from there.</p>
+      </div>
+      <div class="bento">
+        <a class="tile glass dark w rv" href="#book" data-pick="invisalign">
+          <div class="art"><img src="treat-invisalign.jpg" width="1200" height="533" loading="lazy" decoding="async" style="object-position:62% 50%" alt="Placing a clear aligner over the upper teeth" data-i18n-alt="a_t1"></div>
+          <h3 data-i18n="t1">Invisalign &amp; aesthetic orthodontics</h3>
+          <p data-i18n="t1p">Clear, removable aligners that straighten your teeth gradually and barely show at work, in conversation or in photos.</p>
+          <span class="more"><span data-i18n="ask">Ask about this</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h11M9 3.500 13.500 8 9 12.500"/></svg></span>
+        </a>
+        <a class="tile glass rv" style="--d:1" href="#book" data-pick="design">
+          <div class="art"><img src="treat-smile-design.jpg" width="1018" height="710" loading="lazy" decoding="async" style="object-position:50% 62%" alt="Two smiles side by side: uneven teeth on the left, even and brighter teeth on the right" data-i18n-alt="a_t2"></div>
+          <h3 data-i18n="t2">Smile design &amp; whitening</h3>
+          <p data-i18n="t2p">Shape, proportion and shade, planned around your face so the result brightens you without looking artificial.</p>
+          <span class="more"><span data-i18n="ask">Ask about this</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h11M9 3.500 13.500 8 9 12.500"/></svg></span>
+        </a>
+        <a class="tile glass rv" href="#book" data-pick="cleaning">
+          <div class="art"><img src="treat-cleaning.jpg" width="1060" height="701" loading="lazy" decoding="async" style="object-position:60% 60%" alt="Professional polishing of the front teeth" data-i18n-alt="a_t3"></div>
+          <h3 data-i18n="t3">Cleaning &amp; prevention</h3>
+          <p data-i18n="t3p">Gentle professional cleanings and thorough checkups that catch small things while they are still small.</p>
+          <span class="more"><span data-i18n="ask">Ask about this</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h11M9 3.500 13.500 8 9 12.500"/></svg></span>
+        </a>
+        <a class="tile glass w rv" style="--d:1" href="#book" data-pick="aesthetic">
+          <div class="art"><img src="treat-cosmetic.jpg" width="908" height="551" loading="lazy" decoding="async" style="object-position:50% 50%" alt="Bright smile next to a dental mirror and probe" data-i18n-alt="a_t4"></div>
+          <h3 data-i18n="t4">Cosmetic dentistry: veneers &amp; bonding</h3>
+          <p data-i18n="t4p">Veneers and composite resin that repair chips, close gaps and even out worn edges, matched to your natural teeth.</p>
+          <span class="more"><span data-i18n="ask">Ask about this</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.500 8h11M9 3.500 13.500 8 9 12.500"/></svg></span>
+        </a>
+      </div>
+      <p class="note" data-i18n="t_note">Photos in this section are illustrative.</p>
+    </div>
+  </section>
+
+  <section class="dark-panel sec" id="results">
+    <i class="aurora" aria-hidden="true" data-live></i>
+    <div class="wrap">
+      <div class="case case-main">
+        <figure class="lit rv"><img src="case-smile.jpg" width="1000" height="1317" loading="lazy" decoding="async" alt="Patient smiling, with a close-up of the teeth in the lower corner" data-i18n-alt="a_smile"></figure>
+        <div class="case-copy">
+          <h2 class="grad rv" data-i18n="r_h">Results that still look like <em>you</em></h2>
+          <p class="lead rv" style="--d:1" data-i18n="r_p">The best cosmetic work is the kind nobody can point to. People simply notice that you smile more.</p>
+          <ul class="points rv" style="--d:2">
+            <li><b data-i18n="r1">Natural by design</b><span data-i18n="r1p">Shape, texture and shade follow your own features.</span></li>
+            <li><b data-i18n="r2">Planned in the detail</b><span data-i18n="r2p">Close-up photographs show what a mirror misses.</span></li>
+            <li><b data-i18n="r3">Confidence you can feel</b><span data-i18n="r3p">You understand the plan before any treatment begins.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ba">
+        <h3 class="rv" data-i18n="ba_h">A brighter, more even smile, by Dr. Chacin</h3>
+        <div class="pair">
+          <figure class="rv"><div class="lit"><img src="case-before.jpg" width="1000" height="477" loading="lazy" decoding="async" alt="Before: front teeth with yellowing and uneven edges" data-i18n-alt="a_b"></div><figcaption data-i18n="ba1">Before: uneven edges on the front teeth</figcaption></figure>
+          <figure class="rv" style="--d:1"><div class="lit"><img src="case-after.jpg" width="1000" height="482" loading="lazy" decoding="async" alt="After: brighter front teeth with even edges" data-i18n-alt="a_a"></div><figcaption data-i18n="ba2">After: smooth, balanced and natural</figcaption></figure>
+        </div>
+        <p class="note" data-i18n="r_note">Every case is different. Results vary from person to person.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about sec" id="about">
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="photos rv">
+        <img class="big" src="dr-chacin-office.jpg" width="734" height="1030" loading="lazy" decoding="async" alt="Dr. Maria Chacin at her desk in a white coat" data-i18n-alt="a_dr">
+        <img class="small" src="dr-chacin-patient.jpg" width="800" height="650" loading="lazy" decoding="async" alt="Dr. Chacin smiling with a patient in the dental chair" data-i18n-alt="a_pt">
+      </div>
+      <div>
+        <h2 class="grad rv" data-i18n="ab_h">Dentistry with a <em>human</em> side</h2>
+        <p class="lead rv" style="--d:1" data-i18n="ab_p">At Hallandale Dental Care, Dr. Maria Chacin looks after patients from Hallandale and across Miami with one simple habit: she takes the time to talk.</p>
+        <p class="lead rv" style="--d:1" data-i18n="ab_p2">You will know what she sees, what she recommends and why, in plain words and in the language you prefer.</p>
+        <p class="sign rv" style="--d:2"><b data-i18n="sign">Dr. Maria Carolina Chacin, DDS</b><span>Hallandale Dental Care</span></p>
+        <ul class="values">
+          <li class="rv"><b data-i18n="v1">Personal attention</b><span data-i18n="v1p">A plan built around your mouth, your goals and your budget.</span></li>
+          <li class="rv" style="--d:1"><b data-i18n="v2">Modern technology</b><span data-i18n="v2p">Current tools and techniques for precise, comfortable care.</span></li>
+          <li class="rv" style="--d:2"><b data-i18n="v3">Stress-free visits</b><span data-i18n="v3p">A calm pace, no judgment, and time for every question.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit sec" id="visit">
+    <div class="wrap">
+      <div class="head">
+        <h2 class="grad rv" data-i18n="vi_h">What a visit <em>includes</em></h2>
+        <p class="lead rv" style="--d:1" data-i18n="vi_p">No surprises. This is what happens from the moment you sit down with Dr. Chacin.</p>
+      </div>
+      <ol class="steps glass rv">
+        <li><h3 data-i18n="s1">Complete dental exam</h3><p data-i18n="s1p">A detailed review of your whole mouth.</p></li>
+        <li><h3 data-i18n="s2">Personal diagnosis</h3><p data-i18n="s2p">What you need, with everything about it explained.</p></li>
+        <li><h3 data-i18n="s3">Treatment plan</h3><p data-i18n="s3p">The best options for you, based on the confirmed diagnosis.</p></li>
+        <li><h3 data-i18n="s4">Detailed estimate</h3><p data-i18n="s4p">Transparent and adapted to your needs.</p></li>
+        <li><h3 data-i18n="s5">Your questions, answered</h3><p data-i18n="s5p">So you can make the best decision.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="book sec" id="book" style="padding-top:0">
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head">
+        <h2 class="grad rv" data-i18n="b_h">Book in two <em>taps</em></h2>
+        <p class="lead rv" style="--d:1" data-i18n="b_p">Choose a treatment and a time of day. Your message to Dr. Chacin writes itself, and you send it from WhatsApp.</p>
+        <p class="tel rv" style="--d:2"><small data-i18n="b_call">Prefer to call?</small><a class="grad" href="tel:+17542355924">+1 (754) 235-5924</a></p>
+      </div>
+      <form class="form glass rv" id="form">
+        <fieldset>
+          <legend data-i18n="q1">What are you interested in?</legend>
+          <div class="opts tx">
+            <label class="opt"><input type="radio" name="t" value="invisalign" checked><span data-i18n="o1">Invisalign &amp; orthodontics</span></label>
+            <label class="opt"><input type="radio" name="t" value="design"><span data-i18n="o2">Smile design &amp; whitening</span></label>
+            <label class="opt"><input type="radio" name="t" value="cleaning"><span data-i18n="o3">Cleaning &amp; prevention</span></label>
+            <label class="opt"><input type="radio" name="t" value="aesthetic"><span data-i18n="o4">Veneers &amp; bonding</span></label>
+            <label class="opt"><input type="radio" name="t" value="unsure"><span data-i18n="o5">I'm not sure yet, I'd like an evaluation</span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="q2">When works best?</legend>
+          <div class="opts two">
+            <label class="opt"><input type="radio" name="w" value="am" checked><span data-i18n="am">Morning</span></label>
+            <label class="opt"><input type="radio" name="w" value="pm"><span data-i18n="pm">Afternoon</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label class="lbl" for="name" data-i18n="q3">Your name (optional)</label>
+          <input class="txt" id="name" name="name" type="text" autocomplete="name" maxlength="60">
+        </div>
+        <p class="preview" id="preview"></p>
+        <a class="btn" id="send" target="_blank" rel="noopener" href="https://wa.me/17542355924?text=Hi%20Dr.%20Chacin!%20I'd%20like%20to%20book%20an%20appointment."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.300-1 1-1 2.300s1 2.600 1.100 2.800c.1.2 1.900 3 4.700 4.200 1.700.7 2.400.8 3.300.7.5-.1 1.500-.6 1.800-1.200.2-.6.2-1.100.1-1.200 0-.2-.2-.200-.5-.4Z"/></svg><span data-i18n="send">Send on WhatsApp</span></a>
+        <p class="fine" data-i18n="fine">Opens WhatsApp with this message ready. This page stores nothing you type.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <a class="brand" href="#top"><svg viewBox="104 98 200 224" aria-hidden="true"><path fill="#42a85c" d="M109 170C112 118 175 100 215 102C252 104 280 125 274 147L212 274C198 296 182 320 165 318C140 314 108 225 109 170Z"/><path fill="#62cbf0" d="M164 170C172 140 225 133 274 147L212 272C190 245 160 205 164 170Z"/><path fill="#98f3e8" d="M284 153C296 160 302 180 299 200C295 245 275 300 252 306C240 308 228 296 221 284Z"/></svg><span><b>Hallandale Dental Care</b><span>Dr. Maria Chacin</span></span></a>
+      <ul>
+        <li><a href="#treatments" data-i18n="n1">Treatments</a></li>
+        <li><a href="#results" data-i18n="n2">Results</a></li>
+        <li><a href="#about" data-i18n="n3">About</a></li>
+      </ul>
+      <ul>
+        <li><a data-wa="hello" target="_blank" rel="noopener" href="https://wa.me/17542355924">WhatsApp</a></li>
+        <li><a href="tel:+17542355924">+1 (754) 235-5924</a></li>
+        <li style="padding:8px 0">Hallandale / Miami, Florida</li>
+      </ul>
+    </div>
+    <p class="legal">© 2026 Hallandale Dental Care. <span data-i18n="legal">Invisalign® is a trademark of Align Technology, Inc.</span></p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const PHONE = '17542355924';
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const root = document.documentElement;
+
+  /* English lives in the HTML. Spanish lives here, under the same keys. */
+  const es = {
+    title: 'Dra. Maria Chacin | Hallandale Dental Care', nav: 'Principal', lang: 'Idioma',
+    n1: 'Tratamientos', n2: 'Resultados', n3: 'La doctora', booknow: 'Agendar',
+    h1: 'Tu sonrisa, en manos <em>expertas</em>',
+    sub: 'Invisalign, diseño de sonrisa y estética dental con la Dra. Maria Chacin. Primero te escucha, te explica cada opción y planifica un resultado que se parece a ti.',
+    cta: 'Agenda por WhatsApp', see: 'Ver resultados',
+    badge1: 'Atención en Hallandale / Miami', badge2: 'Invisalign &amp; Estética Dental',
+    f1: 'Tu valoración, diagnóstico y plan, directamente con la Dra. Chacin',
+    f2: 'Pasos incluidos en tu cita, de la valoración completa al presupuesto detallado',
+    f3: 'Idiomas. Pregunta lo que quieras en español o en inglés',
+    t_h: 'Tratamientos hechos a tu <em>medida</em>',
+    t_p: 'Cuéntanos qué cambiarías de tu sonrisa o qué quieres mantener sano. Empezamos por ahí.',
+    ask: 'Consultar',
+    t1: 'Invisalign y ortodoncia estética', t1p: 'Alineadores transparentes y removibles que enderezan tus dientes poco a poco y pasan desapercibidos en el trabajo, al conversar y en las fotos.',
+    t2: 'Diseño de sonrisa y blanqueamiento', t2p: 'Forma, proporción y tono, planificados según tu rostro para que el resultado te ilumine sin verse artificial.',
+    t3: 'Limpieza y prevención', t3p: 'Limpiezas profesionales suaves y revisiones completas que detectan lo pequeño cuando todavía es pequeño.',
+    t4: 'Estética dental: carillas y resinas', t4p: 'Carillas y resinas que reparan fracturas, cierran espacios y emparejan bordes desgastados, en armonía con tus dientes naturales.',
+    r_h: 'Resultados que siguen siendo <em>tú</em>',
+    r_p: 'La mejor estética dental es la que nadie logra señalar. La gente solo nota que sonríes más.',
+    r1: 'Naturalidad ante todo', r1p: 'Forma, textura y tono siguen tus propios rasgos.',
+    r2: 'Planificado al detalle', r2p: 'Las fotos de cerca muestran lo que el espejo no ve.',
+    r3: 'Confianza que se siente', r3p: 'Entiendes el plan antes de empezar cualquier tratamiento.',
+    ba_h: 'Una sonrisa más luminosa y pareja, por la Dra. Chacin',
+    ba1: 'Antes: bordes irregulares en los dientes frontales', ba2: 'Después: suave, equilibrada y natural',
+    r_note: 'Cada caso es distinto. Los resultados varían de una persona a otra.',
+    ab_h: 'Odontología con lado <em>humano</em>',
+    ab_p: 'En Hallandale Dental Care, la Dra. Maria Chacin atiende a pacientes de Hallandale y de todo Miami con una costumbre sencilla: se toma el tiempo de conversar.',
+    ab_p2: 'Sabrás qué ve, qué recomienda y por qué, con palabras claras y en el idioma que prefieras.',
+    sign: 'Dra. Maria Carolina Chacin, DDS',
+    v1: 'Atención personalizada', v1p: 'Un plan pensado para tu boca, tus metas y tu presupuesto.',
+    v2: 'Tecnología moderna', v2p: 'Herramientas y técnicas actuales para una atención precisa y cómoda.',
+    v3: 'Trato sin estrés', v3p: 'Un ritmo tranquilo, sin juicios y con tiempo para cada pregunta.',
+    vi_h: 'Qué incluye una <em>cita</em>', vi_p: 'Sin sorpresas. Esto es lo que sucede desde que te sientas con la Dra. Chacin.',
+    s1: 'Valoración odontológica completa', s1p: 'Una revisión detallada de toda tu cavidad oral.',
+    s2: 'Diagnóstico personalizado', s2p: 'Lo que necesitas, con todo explicado.',
+    s3: 'Plan de tratamiento', s3p: 'Las mejores opciones para ti, según el diagnóstico confirmado.',
+    s4: 'Presupuesto detallado', s4p: 'Transparente y adaptado a tus necesidades.',
+    s5: 'Resolución de dudas', s5p: 'Para que tomes la mejor decisión.',
+    b_h: 'Agenda en dos <em>toques</em>', b_p: 'Elige un tratamiento y un horario. Tu mensaje para la Dra. Chacin se escribe solo y lo envías desde WhatsApp.',
+    b_call: '¿Prefieres llamar?', q1: '¿Qué te interesa?', q2: '¿Qué horario prefieres?', q3: 'Tu nombre (opcional)',
+    o1: 'Invisalign y ortodoncia', o2: 'Diseño de sonrisa y blanqueamiento', o3: 'Limpieza y prevención', o4: 'Carillas y resinas', o5: 'Aún no lo sé, quiero una valoración',
+    am: 'Mañana', pm: 'Tarde', send: 'Enviar por WhatsApp',
+    fine: 'Abre WhatsApp con este mensaje listo. Esta página no guarda nada de lo que escribes.',
+    legal: 'Invisalign® es una marca de Align Technology, Inc.',
+    t_note: 'Las fotos de esta sección son ilustrativas.',
+    a_t1: 'Colocación de un alineador transparente sobre los dientes superiores', a_t2: 'Dos sonrisas lado a lado: dientes irregulares a la izquierda, parejos y más claros a la derecha',
+    a_t3: 'Pulido profesional de los dientes frontales', a_t4: 'Sonrisa luminosa junto a un espejo y una sonda dental',
+    a_smile: 'Paciente sonriendo, con un primer plano de los dientes en la esquina inferior',
+    a_b: 'Antes: dientes frontales amarillentos y con bordes irregulares', a_a: 'Después: dientes frontales más claros y con bordes parejos',
+    a_dr: 'La Dra. Maria Chacin en su escritorio con bata blanca', a_pt: 'La Dra. Chacin sonriendo con un paciente en el sillón dental'
+  };
+  const msg = {
+    en: { hi: "Hi Dr. Chacin! I'd like to book an appointment.", t: 'Treatment', w: 'Preferred time', n: 'Name',
+      v: { invisalign: 'Invisalign / orthodontics', design: 'Smile design / whitening', cleaning: 'Cleaning / prevention', aesthetic: 'Veneers / bonding', unsure: 'Not sure yet, evaluation', am: 'Morning', pm: 'Afternoon' } },
+    es: { hi: '¡Hola, Dra. Chacin! Me gustaría agendar una cita.', t: 'Tratamiento', w: 'Horario preferido', n: 'Nombre',
+      v: { invisalign: 'Invisalign / ortodoncia', design: 'Diseño de sonrisa / blanqueamiento', cleaning: 'Limpieza / prevención', aesthetic: 'Carillas / resinas', unsure: 'Aún no lo sé, valoración', am: 'Mañana', pm: 'Tarde' } }
+  };
+
+  /* Every translatable slot: [attribute on the element, how to read it, how to write it] */
+  const slots = [
+    ['i18n', e => e.innerHTML, (e, v) => e.innerHTML = v],
+    ['i18nAlt', e => e.alt, (e, v) => e.alt = v],
+    ['i18nAria', e => e.getAttribute('aria-label'), (e, v) => e.setAttribute('aria-label', v)]
+  ].flatMap(([k, get, set]) => $$(`[data-${k.replace(/[A-Z]/g, c => '-' + c.toLowerCase())}]`)
+    .map(e => ({ e, set, key: e.dataset[k], en: get(e) })));
+  const enTitle = document.title;
+
+  const form = document.getElementById('form');
+  const send = document.getElementById('send');
+  const preview = document.getElementById('preview');
+  const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+  let lang = 'en';
+
+  function compose() {
+    const m = msg[lang], d = new FormData(form), name = d.get('name').trim();
+    const text = [m.hi, `${m.t}: ${m.v[d.get('t')]}`, `${m.w}: ${m.v[d.get('w')]}`, name && `${m.n}: ${name}`].filter(Boolean).join('\n');
+    preview.textContent = text;
+    send.href = wa(text);
+  }
+  function setLang(next) {
+    lang = next === 'es' ? 'es' : 'en';
+    root.lang = lang;
+    document.title = lang === 'es' ? es.title : enTitle;
+    slots.forEach(s => s.set(s.e, lang === 'es' ? es[s.key] : s.en));
+    $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
+    $$('[data-wa]').forEach(a => a.href = wa(msg[lang].hi));
+    compose();
+  }
+  $$('[data-lang]').forEach(b => b.addEventListener('click', () => {
+    setLang(b.dataset.lang);
+    try { localStorage.setItem('hdc-lang', lang); } catch {}
+  }));
+  let saved = null;
+  try { saved = localStorage.getItem('hdc-lang'); } catch {}
+  setLang(new URLSearchParams(location.search).get('lang') || saved);
+
+  form.addEventListener('input', compose);
+  form.addEventListener('submit', e => { e.preventDefault(); send.click(); });
+  $$('[data-pick]').forEach(a => a.addEventListener('click', () => {
+    form.elements.t.value = a.dataset.pick;
+    compose();
+  }));
+
+  /* Reveal on scroll, and rest the looping motion while it is off screen */
+  const reveal = new IntersectionObserver(es => es.forEach(x => {
+    if (x.isIntersecting) { x.target.classList.add('in'); reveal.unobserve(x.target); }
+  }), { threshold: .08, rootMargin: '0px 0px -6% 0px' });
+  $$('.rv').forEach(e => reveal.observe(e));
+  const live = new IntersectionObserver(es => es.forEach(x => x.target.classList.toggle('off', !x.isIntersecting)));
+  $$('.hero, .dark-panel').forEach(e => live.observe(e));
+
+  /* Soft light that follows the cursor on the treatment cards */
+  if (matchMedia('(hover:hover) and (pointer:fine)').matches) $$('.tile').forEach(t =>
+    t.addEventListener('pointermove', e => {
+      const r = t.getBoundingClientRect();
+      t.style.setProperty('--x', e.clientX - r.left + 'px');
+      t.style.setProperty('--y', e.clientY - r.top + 'px');
+    }));
+})();
+</script>
+</body>
+</html>
